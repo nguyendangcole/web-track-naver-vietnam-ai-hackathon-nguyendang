@@ -1,0 +1,4 @@
+/* src/driver-fix.css */
+.driver-overlay { z-index: 2147483645 !important; pointer-events: auto !important; }
+.driver-popover { z-index: 2147483646 !important; pointer-events: auto !important; }
+.driver-popover *, .driver-popover button { pointer-events: auto !important; }
